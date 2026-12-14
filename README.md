@@ -1,78 +1,130 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,50:54218B,100:FF4FD8&height=200&section=header&text=NIKKOLAI.exe&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=CODE%20%7C%20CREATE%20%7C%20DOMINATE&descAlignY=60&descSize=16" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080014,25:30105C,60:8B2BE2,100:FF4FD8&height=240&section=header&text=NIKKOLAI%20ACOSTA&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=INFORMATION%20SYSTEMS%20%7C%20DEVELOPER%20%7C%20GAMER&descAlignY=60&descSize=15" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=FF4FD8&center=true&vCenter=true&width=600&lines=Hello%2C+World!+I'm+Nikkolai;Information+Systems+Student;Passionate+About+Programming;Badminton+Enthusiast;Call+of+Duty+Mobile+Gamer" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=900&color=FF4FD8&center=true&vCenter=true&width=650&lines=HELLO%2C+WORLD!+%F0%9F%91%8B;I'M+NIKKOLAI+ACOSTA;INFORMATION+SYSTEMS+STUDENT;PROGRAMMER+IN+PROGRESS;BADMINTON+ENTHUSIAST+%F0%9F%8F%B8;CALL+OF+DUTY+MOBILE+GAMER+%F0%9F%8E%AE" alt="Animated typing"/>
 
 <br/>
 
-![GitHub](https://img.shields.io/badge/GitHub-nikkolaiacosta-181717?style=for-the-badge&logo=github)
-![Developer](https://img.shields.io/badge/Developer-In_Progress-8B2BE2?style=for-the-badge&logo=visualstudiocode)
-![Gamer](https://img.shields.io/badge/CODM-Gamer-FF4FD8?style=for-the-badge)
+<a href="https://github.com/nikkolaiacosta">
+<img src="https://img.shields.io/badge/GitHub-nikkolaiacosta-181717?style=for-the-badge&logo=github"/>
+</a>
+<a href="mailto:kolesacosta@gamail.com">
+<img src="https://img.shields.io/badge/Email-Contact%20Me-FF4FD8?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<img src="https://komarev.com/ghpvc/?username=nikkolaiacosta&style=for-the-badge&color=8B2BE2"/>
 
 </div>
 
 ---
 
-## 👨‍💻 ABOUT ME
+## 🌌 ABOUT ME
 
 ```bash
 ┌──(nikkolai㉿github)-[~]
 └─$ whoami
 
 Name       : Nikkolai Acosta
-Program    : Information Systems
-Role       : Student Developer
+Course     : Information Systems
+Occupation : Student Developer
 Interests  : Programming & Technology
 Hobbies    : Programming, Badminton, Gaming
-Game       : Call of Duty Mobile
-Status     : Always learning and improving...
+Favorite   : Call of Duty Mobile
+Status     : Learning and improving every day
 ```
 
-I'm an Information Systems student passionate about technology, programming, and creating useful applications. Outside coding, I enjoy playing badminton and Call of Duty Mobile.
+Hello! I'm **Nikkolai Acosta**, an Information Systems student who enjoys programming, exploring technology, and building creative projects.
 
-## 💻 TECH STACK
+When I'm not coding, I enjoy playing badminton and Call of Duty Mobile.
 
-### Programming Languages
+My goal is to continuously improve my skills, develop useful applications, and become a better developer.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![CSharp](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+## 💻 PROGRAMMING & TECHNOLOGY
 
-### Tools
+<div align="center">
 
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+<img src="https://skillicons.dev/icons?i=python,cs,html,css,js,mysql,git,github,vscode,visualstudio" />
+
+</div>
+
+**Currently interested in:**
+- Software Development
+- Web Development
+- Database Management
+- Application Development
+- Information Systems
 
 ## 🏸 HOBBIES & INTERESTS
 
-| Hobby | Description |
+<div align="center">
+
+| 💻 PROGRAMMING | 🏸 BADMINTON | 🎮 GAMING |
+|:---:|:---:|:---:|
+| Building projects | Playing badminton | Call of Duty Mobile |
+| Learning code | Improving skills | Competitive gaming |
+| Exploring tech | Staying active | Gaming community |
+
+</div>
+
+## 🎮 CALL OF DUTY MOBILE
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2500&pause=1000&color=FF4FD8&center=true&vCenter=true&width=450&lines=CALL+OF+DUTY+MOBILE;LOCK+IN.+AIM+HIGH.;GAME+ON.+NEVER+GIVE+UP." />
+
+**Welcome to my gaming section!**
+
+[![CODM PROFILE](https://img.shields.io/badge/🎮_MY_CODM_PROFILE-8B2BE2?style=for-the-badge)](codm/README.md)
+
+</div>
+
+### CODM FILES
+
+| Folder / File | Description |
 |---|---|
-| 💻 Programming | Learning, coding and building projects |
-| 🏸 Badminton | Playing and improving my skills |
-| 🎮 Gaming | Call of Duty Mobile |
+| [CODM Profile](codm/profile.md) | My gaming identity |
+| [Loadouts](codm/loadouts.md) | Weapons and setups |
+| [Achievements](codm/achievements.md) | My gaming milestones |
+| [Screenshots](codm/screenshots/) | Gaming screenshots |
+
+## 📂 MY PORTFOLIO
+
+<div align="center">
+
+<a href="https://github.com/nikkolaiacosta/nikkolaiacosta/tree/main/codm">
+<img src="https://img.shields.io/badge/CODM-GAMING%20PORTFOLIO-FF4FD8?style=for-the-badge&logo=gamepad"/>
+</a>
+
+<a href="https://github.com/nikkolaiacosta/nikkolaiacosta/tree/main/programming">
+<img src="https://img.shields.io/badge/PROGRAMMING-MY%20PROJECTS-8B2BE2?style=for-the-badge&logo=visualstudiocode"/>
+</a>
+
+<a href="https://github.com/nikkolaiacosta/nikkolaiacosta/tree/main/badminton">
+<img src="https://img.shields.io/badge/BADMINTON-MY%20HOBBY-00BFFF?style=for-the-badge"/>
+</a>
+
+</div>
 
 ## 🚀 FEATURED PROJECTS
 
-- 🧮 **Numerical Root Finder** — Python Bisection Method
-- 🌐 **Web Development** — Web application projects
-- 🗄️ **Information Systems** — Database and system development
+| Project | Description | Language |
+|---|---|---|
+| Numerical Root Finder | Bisection Method Calculator | Python |
+| Web Development | Web application projects | HTML / CSS |
+| Database Projects | Information systems | SQL / C# |
 
 ## 📊 GITHUB STATISTICS
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=nikkolaiacosta&show_icons=true&theme=synthwave&hide_border=true" width="48%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=nikkolaiacosta&show_icons=true&theme=synthwave&hide_border=true&include_all_commits=true" width="49%"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nikkolaiacosta&layout=compact&theme=synthwave&hide_border=true" width="48%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nikkolaiacosta&layout=compact&theme=synthwave&hide_border=true" width="49%"/>
 
-<img src="https://streak-stats.demolab.com?user=nikkolaiacosta&theme=synthwave&hide_border=true" width="70%"/>
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=nikkolaiacosta&theme=synthwave&hide_border=true" width="75%"/>
 
 </div>
 
@@ -80,35 +132,53 @@ I'm an Information Systems student passionate about technology, programming, and
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/nikkolaiacosta/nikkolaiacosta/output/snake.svg" width="100%"/>
+<img src="https://raw.githubusercontent.com/nikkolaiacosta/nikkolaiacosta/output/snake.svg" alt="GitHub contribution snake" width="100%"/>
 
 </div>
 
 ## 💻 DEVELOPER TERMINAL
 
 ```python
-class Developer:
+class Nikkolai:
     def __init__(self):
         self.name = "Nikkolai Acosta"
         self.course = "Information Systems"
-        self.hobbies = ["Programming", "Badminton", "Gaming"]
-        self.goal = "Become a better developer"
+        self.hobbies = [
+            "Programming",
+            "Badminton",
+            "Gaming"
+        ]
+        self.goal = "Become a Software Developer"
 
-    def motto(self):
-        return "Learn. Code. Improve. Repeat."
+    def introduce(self):
+        return "Learning. Building. Improving."
 
-me = Developer()
-print(me.motto())
+developer = Nikkolai()
+print(developer.introduce())
 ```
+
+## 📬 CONTACT ME
+
+<div align="center">
+
+<a href="mailto:kolesacosta@gamail.com">
+<img src="https://img.shields.io/badge/EMAIL-Contact%20Me-FF4FD8?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://github.com/nikkolaiacosta">
+<img src="https://img.shields.io/badge/GITHUB-Follow%20Me-8B2BE2?style=for-the-badge&logo=github"/>
+</a>
+
+</div>
 
 ---
 
 <div align="center">
 
-### ⚡ KEEP LEARNING. KEEP BUILDING.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=19&duration=3000&pause=1000&color=FF4FD8&center=true&vCenter=true&width=500&lines=THANKS+FOR+VISITING!;KEEP+CODING.+KEEP+GROWING.;SEE+YOU+IN+THE+NEXT+PROJECT." />
 
-**WELCOME TO MY DIGITAL WORLD.**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF4FD8,50:8B2BE2,100:080014&height=130&section=footer"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF4FD8,50:8B2BE2,100:090014&height=120&section=footer"/>
+**© 2026 NIKKOLAI ACOSTA | BUILT WITH 💜**
 
 </div>
